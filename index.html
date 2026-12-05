@@ -6,6 +6,32 @@
 <title>JAKE VOICE · CHRONOS ARTISTRY | 工业设计 · 照明设计 · 全流程产品开发</title>
 <meta name="description" content="20年工业与照明设计师 JAKE（王俊杰）——国家注册高级工业设计师 / 国家注册高级照明设计师。从概念到量产的全流程产品开发，覆盖消费电子、小家电、家居、五金、文创及城市亮化工程。" />
 <link rel="stylesheet" href="style.css" />
+<style>
+  /* 作品分类入口（首页）— 浅米底 + 香槟金，与站点 VI 一致 */
+  .portfolio-index{background:linear-gradient(180deg,#fbf8f3,#f6f0e3);padding:88px 0 84px;}
+  .portfolio-index .sec-head{margin-bottom:52px;}
+  .pi-list{border-top:1px solid var(--line);}
+  .pi-row{
+    display:grid;grid-template-columns:56px minmax(240px,1fr) 1.1fr 30px;
+    align-items:center;gap:18px;
+    padding:25px 8px;border-bottom:1px solid var(--line);
+    text-decoration:none;color:inherit;
+    transition:background .25s var(--ease),padding .25s var(--ease);
+  }
+  .pi-row:hover{background:rgba(200,169,91,.08);padding-left:18px;padding-right:18px;}
+  .pi-num{font-size:13px;font-weight:bold;color:var(--gold);letter-spacing:1px;font-family:Arial,sans-serif;}
+  .pi-main{min-width:0;}
+  .pi-title{display:block;font-size:18px;font-weight:bold;color:#23201b;letter-spacing:.3px;}
+  .pi-en{display:block;font-size:10.5px;font-weight:400;color:#8a8170;letter-spacing:1.6px;margin-top:7px;font-family:Arial,sans-serif;}
+  .pi-tags{font-size:13.5px;color:var(--muted);letter-spacing:.3px;}
+  .pi-arrow{font-size:19px;color:var(--gold);text-align:right;transition:transform .25s var(--ease);}
+  .pi-row:hover .pi-arrow{transform:translateX(5px);}
+  @media(max-width:820px){
+    .pi-row{grid-template-columns:40px 1fr 22px;row-gap:8px;padding:22px 4px;}
+    .pi-tags{grid-column:2/3;font-size:12.5px;}
+    .pi-arrow{grid-column:3/4;grid-row:1/2;}
+  }
+</style>
 </head>
 <body>
 
@@ -89,29 +115,57 @@
   </div>
 </section>
 
-<!-- ═══ WORKS TEASER ═══ -->
-<section class="works-section">
+<!-- ═══ WORKS TEASER · 作品分类入口 ═══ -->
+<section class="portfolio-index reveal">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">PORTFOLIO · 作品精选</span>
+      <span class="eyebrow">PORTFOLIO · 作品分类</span>
       <h2>横跨 <em>工业设计</em> 与 <em>光影艺术</em></h2>
-      <p>从消费电子、医疗器械到城市亮化与文化装置——以下为部分落地项目，完整作品集请进入作品页。</p>
+      <p>从消费电子、医疗器械到城市亮化与文化装置——以下为作品分类入口，点击进入完整作品集。</p>
     </div>
-    <div class="pf-grid">
-      <div class="card reveal">
-        <div class="card-img"><img src="assets/1 (5).png.webp" alt="小蓝机器人 BE-EMR 导览版" loading="lazy"/><div class="overlay"><span>查看</span></div></div>
-        <div class="card-body"><h3>小蓝机器人 BE-EMR</h3><p>导览版 &amp; 智控版 · 产品外观 ID + 3D 建模渲染</p><span class="card-badge">消费电子</span></div>
-      </div>
-      <div class="card reveal d1">
-        <div class="card-img"><img src="assets/1 (15).png.webp" alt="灯具产品设计" loading="lazy"/><div class="overlay"><span>查看</span></div></div>
-        <div class="card-body"><h3>灯具产品全流程</h3><p>ID 方案 → CMF → 3D 建模 → 渲染 → 夜景验证</p><span class="card-badge gold">照明产品</span></div>
-      </div>
-      <a class="card reveal d2" href="case-jingzhou.html">
-        <div class="card-img"><img src="assets/3 (11).png.webp" alt="荆州凤凰路灯" loading="lazy"/><div class="overlay"><span>查看详情</span></div></div>
-        <div class="card-body"><h3>荆州凤凰路灯</h3><p>设计方案荣获一等奖，顺利中标四千万元 EPC 项目</p><span class="card-badge gold">★ 获奖项目</span></div>
+    <div class="pi-list">
+      <a class="pi-row reveal" href="works.html#industrial">
+        <span class="pi-num">01</span>
+        <span class="pi-main">
+          <span class="pi-title">工业设计 <span class="pi-en">INDUSTRIAL DESIGN</span></span>
+        </span>
+        <span class="pi-tags">消费电子 · 医疗器械 · 精密仪器 · 军工电子</span>
+        <span class="pi-arrow">→</span>
+      </a>
+      <a class="pi-row reveal" href="works.html#lighting">
+        <span class="pi-num">02</span>
+        <span class="pi-main">
+          <span class="pi-title">灯具产品设计 <span class="pi-en">LIGHTING PRODUCTS</span></span>
+        </span>
+        <span class="pi-tags">大功率 LED · 定制灯具 · 护眼台灯 · 艺术光影</span>
+        <span class="pi-arrow">→</span>
+      </a>
+      <a class="pi-row reveal" href="works.html#smartcity">
+        <span class="pi-num">03</span>
+        <span class="pi-main">
+          <span class="pi-title">智慧城市 文化定制 <span class="pi-en">URBAN LUMINOSITY</span></span>
+        </span>
+        <span class="pi-tags">城市亮化 · 智慧路灯 · 文化装置 · EPC 工程</span>
+        <span class="pi-arrow">→</span>
+      </a>
+      <a class="pi-row reveal" href="works.html#architecture">
+        <span class="pi-num">04</span>
+        <span class="pi-main">
+          <span class="pi-title">建筑 光影艺术 <span class="pi-en">ARCHITECTURAL LIGHT</span></span>
+        </span>
+        <span class="pi-tags">地标公建 · 文化遗产 · 古建照明 · 室内外光环境</span>
+        <span class="pi-arrow">→</span>
+      </a>
+      <a class="pi-row reveal" href="works.html#logo">
+        <span class="pi-num">05</span>
+        <span class="pi-main">
+          <span class="pi-title">LOGO · VI 设计 <span class="pi-en">BRAND IDENTITY</span></span>
+        </span>
+        <span class="pi-tags">品牌标识 · 视觉识别系统 · 空间平面设计</span>
+        <span class="pi-arrow">→</span>
       </a>
     </div>
-    <div style="text-align:center;margin-top:44px;" class="reveal"><a href="works.html" class="btn btn-gold">进入完整作品集 →</a></div>
+    <div style="text-align:center;margin-top:56px;" class="reveal"><a href="works.html" class="btn btn-gold">进入完整作品集 →</a></div>
   </div>
 </section>
 
