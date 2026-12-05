@@ -1,0 +1,22 @@
+# ── 原始位图源文件（网站已改用 WebP，本地保留作为备份，不发布）──
+assets/*.png
+assets/*.jpg
+assets/*.jpeg
+
+# ── 本次新增：SV30 / 精密仪器 / 大唐终端 图片需发布 ──
+!assets/sv30-exploded.png
+!assets/be-vfm-exploded.png
+!assets/datang-portable.jpg
+!assets/datang-pda-1.jpg
+!assets/datang-pda-2.jpg
+!assets/datang-data-1.png
+!assets/datang-data-2.png
+
+# ── 非站点文件 ──
+*.py
+*.txt
+out.log
+.workbuddy/
+.DS_Store
+Thumbs.db
+Desktop.ini
